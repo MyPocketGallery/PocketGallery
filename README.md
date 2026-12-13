@@ -101,4 +101,13 @@ https://openaccess-api.clevelandart.org/api/artworks/?has\_image=1\&limit=15
 
 
 This project was developed as part of a user-centred design and mobile application development assignment.
+## Application Screens
 
+Pocket Gallery includes four main functions:
+
+1. **Explore Artworks:** Users can browse artwork images in a two-column gallery.
+2. **Search Artworks:** Users can search for artworks by entering a title.
+3. **Favourites:** Users can save artworks and view their favourite selections.
+4. **Artwork Details:** Users can select an artwork to view its image, title, artist, creation date, and department.
+
+These features provide a simple way to explore and learn about artworks using a mobile application.
