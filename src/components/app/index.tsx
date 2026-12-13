@@ -30,7 +30,7 @@ export default function HomeScreen() {
 
 
   useEffect(() => {
-    fetch(
+    ch(
      'https://openaccess-api.clevelandart.org/api/artworks/?has_image=1&limit=15'
 )
       .then(response => response.json())
@@ -38,7 +38,7 @@ export default function HomeScreen() {
       .catch(error => console.log('Loading error:', error))
       .finally(() => setLoading(false));
   }, []);
-
+fet
   const filteredArtworks = artworks.filter(item =>
   (item.title || '').toLowerCase().includes(search.toLowerCase())
 );
