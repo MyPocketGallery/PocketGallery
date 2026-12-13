@@ -30,7 +30,7 @@ A mobile art gallery application built with React Native and Expo. Pocket Galler
 
 \- React Native
 
-\- Expo
+\- Expo SDK 58
 
 \- TypeScript
 
